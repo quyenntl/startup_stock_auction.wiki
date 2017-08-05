@@ -6,6 +6,7 @@ Luật đấu giá:
 -	Các nhà đầu tư (NĐT) tham gia đặt lệnh trong thời gian đấu giá (gọi là phiên đấu giá). Trong phiên đấu giá, NĐT có thể điều chỉnh bằng cách đặt lại lệnh. Khi đặt lại lệnh, lệnh mới sẽ thay thế lệnh cũ. 
 -	Giá khớp lệnh sẽ được chốt khi kết thúc phiên đấu giá. 
 -	Các NĐT nào đặt giá cao hơn hoặc bằng giá khớp lệnh thì sẽ được mua CP tại mức giá khớp lệnh. Nếu có NĐT đặt cùng mức giá, ưu tiên số CP đặt mua (nhiều hơn thì ưu tiên hơn); Nếu cùng số CP đặt mua thì ưu tiền thời gian đặt lệnh mức giá đó (ai đặt trước được ưu tiên trước).
+> Chú ý: Bạn chỉ được chào cho tối đa 99 NĐT tham gia đấu giá thôi nhé, vì quy định của VN là chào bán cho trên 100 NĐT là theo pháp luật chứng khoán.
 Sau đây là trình tự thực hiện:
 ## 2.	Trình tự thực hiện:
 * Bước 1: Công bố thông tin về startup định kêu gọi vốn và kêu gọi các NĐT tham gia góp vốn bằng hình thức đấu giá mua cổ phần (ví dụ phạm vi khoảng 1000CP, tương ứng 10% để huy động tối thiểu 2 tỷ đồng).
